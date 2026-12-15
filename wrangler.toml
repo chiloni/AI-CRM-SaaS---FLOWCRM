@@ -1,0 +1,8 @@
+name = "flowcrm"
+main = "worker/index.js"
+compatibility_date = "2026-12-14"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
